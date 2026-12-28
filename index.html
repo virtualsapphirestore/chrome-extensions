@@ -1,29 +1,34 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Virtual Sapphire Store — Extensões para Chrome</title>
+  <title>Virtual Sapphire Store — Privacy-First Software, APIs, Data Actors &amp; Browser Extensions</title>
+  <meta name="description" content="Independent software studio building privacy-first web tools, Google Sheets add-ons, Chrome/Edge/Firefox extensions, RapidAPI micro-APIs, and B2B Apify data actors." />
+  <meta name="google-site-verification" content="ppUSHIjom6Q4LwGEwIZNDKid3zCPgF-3v6j93t-S03w" />
+  <link rel="canonical" href="https://virtualsapphirestore.github.io/chrome-extensions/" />
   <style>
-    :root { --bg:#0b1120; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#10b981; --accent2:#3b82f6; }
+    :root { --bg:#0b1120; --card:#111827; --border:#1f2937; --text:#f3f4f6; --muted:#9ca3af; --accent:#10b981; --accent2:#3b82f6; --teal:#14b8a6; }
     * { box-sizing:border-box; }
     body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
-    .wrap { max-width:960px; margin:0 auto; padding:48px 20px; }
-    header { text-align:center; margin-bottom:44px; }
-    h1 { margin:0 0 10px; font-size:2.1rem; letter-spacing:-0.02em; }
-    .sub { color:var(--muted); max-width:600px; margin:0 auto; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:22px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:26px; display:flex; flex-direction:column; gap:14px; }
-    .badge { display:inline-block; font-size:.78rem; font-weight:600; padding:4px 10px; border-radius:999px; width:fit-content; }
+    .wrap { max-width:1040px; margin:0 auto; padding:44px 20px 64px; }
+    header { text-align:center; margin-bottom:40px; }
+    h1 { margin:0 0 10px; font-size:2.2rem; letter-spacing:-0.02em; }
+    .sub { color:var(--muted); max-width:680px; margin:0 auto; }
+    h2.section { margin:38px 0 16px; font-size:1.25rem; color:#5eead4; border-bottom:1px solid var(--border); padding-bottom:8px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:18px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; display:flex; flex-direction:column; gap:10px; }
+    .badge { display:inline-block; font-size:.75rem; font-weight:700; padding:3px 10px; border-radius:999px; width:fit-content; }
     .b-blue { background:rgba(59,130,246,.15); color:#60a5fa; }
     .b-green { background:rgba(16,185,129,.15); color:#34d399; }
-    h2 { margin:0; font-size:1.35rem; }
-    p { margin:0; color:var(--muted); }
-    .actions { margin-top:auto; display:flex; flex-wrap:wrap; gap:10px; padding-top:10px; }
-    a.btn { text-decoration:none; padding:10px 16px; border-radius:10px; font-weight:600; font-size:.92rem; }
+    .b-teal { background:rgba(20,184,166,.16); color:#5eead4; }
+    h3 { margin:0; font-size:1.15rem; }
+    p { margin:0; color:var(--muted); font-size:0.93rem; }
+    .actions { margin-top:auto; display:flex; flex-wrap:wrap; gap:8px; padding-top:10px; }
+    a.btn { text-decoration:none; padding:8px 14px; border-radius:9px; font-weight:600; font-size:.86rem; }
     .primary { background:var(--accent); color:#052e16; }
     .secondary { background:#1f2937; color:var(--text); }
-    footer { text-align:center; color:var(--muted); margin-top:52px; font-size:.88rem; }
+    footer { text-align:center; color:var(--muted); margin-top:52px; font-size:.86rem; border-top:1px solid var(--border); padding-top:20px; }
     footer a { color:#93c5fd; }
   </style>
 </head>
@@ -31,39 +36,103 @@
   <div class="wrap">
     <header>
       <h1>Virtual Sapphire Store</h1>
-      <p class="sub">Extensões leves, rápidas e privadas para Google Chrome — sem rastreamento, sem assinaturas abusivas.</p>
+      <p class="sub">Privacy-first software, browser extensions, Google Sheets add-ons, B2B data actors, and deterministic edge APIs — built for speed, zero bloat, and honest pricing.</p>
     </header>
+
+    <h2 class="section">Web Tools &amp; Productivity Add-ons</h2>
     <div class="grid">
       <div class="card">
-        <span class="badge b-blue">Produtividade · EN / PT-BR</span>
-        <h2>TabPulse — Honest Auto Refresh</h2>
-        <p>Atualize múltiplas abas automaticamente, cada uma com seu próprio intervalo. Abas ilimitadas grátis, pausa em 1 clique e Pro com pagamento único.</p>
+        <span class="badge b-teal">Web App · 16 Languages · Zero Upload (GDPR)</span>
+        <h3>StatementVault — Bank Statement PDF to Excel &amp; CSV</h3>
+        <p>Convert Sparkasse, ING, Chase, Revolut, Nubank and 40+ bank statement PDFs into audited 3-tab Excel (.xlsx) and CSV files 100% inside your browser.</p>
         <div class="actions">
-          <a class="btn primary" href="./tabpulse/">Página do produto</a>
-          <a class="btn secondary" href="./tabpulse/privacy.html">Política de Privacidade</a>
+          <a class="btn primary" href="https://statementvault.virtualsapphire-store.workers.dev/">Open StatementVault</a>
+          <a class="btn secondary" href="https://statementvault.virtualsapphire-store.workers.dev/banks/sparkasse/">Sparkasse</a>
+          <a class="btn secondary" href="https://statementvault.virtualsapphire-store.workers.dev/banks/ing-nl/">ING</a>
         </div>
       </div>
       <div class="card">
-        <span class="badge b-green">Escrita PT-BR · 100% Local</span>
-        <h2>TextoLimpo — Corretor PT-BR</h2>
-        <p>Corretor ortográfico, de acentuação e gramática em português do Brasil rodando 100% no seu navegador com dicionário VERO. Nenhum texto sai do computador.</p>
+        <span class="badge b-green">Google Sheets Add-on · Privacy-First</span>
+        <h3>SheetPolish — Data Cleaner &amp; Deduplicator</h3>
+        <p>Clean dirty whitespace, remove exact &amp; fuzzy duplicates, normalize international currencies, and reconcile two tabs 100% locally inside Google Sheets.</p>
         <div class="actions">
-          <a class="btn primary" href="./textolimpo/">Página do produto</a>
-          <a class="btn secondary" href="./textolimpo/privacy.html">Política de Privacidade</a>
+          <a class="btn primary" href="./sheetpolish/">Product Page</a>
+          <a class="btn secondary" href="./sheetpolish/privacy.html">Privacy Policy</a>
         </div>
       </div>
       <div class="card">
-        <span class="badge b-blue">Leitura · EN / PT-BR</span>
-        <h2>ClearRead — Modo Leitura Limpo</h2>
-        <p>Leia artigos sem anúncios nem distrações com 4 temas, ajuste de tipografia, tempo de leitura e Pro com voz, destaques/notas e exportação Markdown/HTML/PDF.</p>
+        <span class="badge b-blue">Calculators · Brazil (PT-BR)</span>
+        <h3>ContaSimplificada</h3>
+        <p>Free, fast Brazilian financial, salary, tax, and labor calculators with updated 2026 rules.</p>
         <div class="actions">
-          <a class="btn primary" href="./clearread/">Página do produto</a>
-          <a class="btn secondary" href="./clearread/privacy.html">Política de Privacidade</a>
+          <a class="btn primary" href="https://contasimplificada.com.br/">Visit ContaSimplificada</a>
         </div>
       </div>
     </div>
+
+    <h2 class="section">Browser Extensions (Chrome · Edge · Firefox)</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="badge b-blue">Productivity · EN / PT-BR</span>
+        <h3>TabPulse — Honest Auto Refresh</h3>
+        <p>Auto-refresh multiple tabs with independent timers, 1-click pause, keyword alerts, and lifetime Pro without subscriptions.</p>
+        <div class="actions">
+          <a class="btn primary" href="./tabpulse/">Product Page</a>
+          <a class="btn secondary" href="https://chromewebstore.google.com/detail/lemkomplkaofijgddhapnnplmafognkf">Chrome</a>
+          <a class="btn secondary" href="https://microsoftedge.microsoft.com/addons/detail/kkjphdjlcoadljjpghfkenbgaogmleig">Edge</a>
+          <a class="btn secondary" href="./tabpulse/privacy.html">Privacy</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="badge b-green">Portuguese Writing · 100% Local</span>
+        <h3>TextoLimpo — Corretor Ortográfico PT-BR</h3>
+        <p>Brazilian Portuguese spellcheck, accentuation, and grammar correction running 100% offline in your browser with VERO dictionary.</p>
+        <div class="actions">
+          <a class="btn primary" href="./textolimpo/">Product Page</a>
+          <a class="btn secondary" href="https://chromewebstore.google.com/detail/npfbmhommlolcioogmdfjmmfafmpmfjf">Chrome</a>
+          <a class="btn secondary" href="./textolimpo/privacy.html">Privacy</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="badge b-blue">Reader Mode · EN / PT-BR</span>
+        <h3>ClearRead — Distraction-Free Reader</h3>
+        <p>Clean distraction-free reading with 4 themes, typography controls, text-to-speech, highlights, and Markdown/PDF export.</p>
+        <div class="actions">
+          <a class="btn primary" href="./clearread/">Product Page</a>
+          <a class="btn secondary" href="https://microsoftedge.microsoft.com/addons/detail/ibienioappojppclegdadflpfcjofdgp">Edge</a>
+          <a class="btn secondary" href="./clearread/privacy.html">Privacy</a>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section">B2B Data Actors (Apify Store + MCP) &amp; Edge APIs (RapidAPI)</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="badge b-teal">Apify Store · SEC EDGAR &amp; NIH</span>
+        <h3>B2B Lead &amp; Funding Intelligence Actors</h3>
+        <p>Official-source structured datasets for sales teams, VCs, recruiters, and AI agents (MCP ready):</p>
+        <div class="actions">
+          <a class="btn secondary" href="https://apify.com/virtualsapphire/sec-form-d-funding-monitor">US Startup Funding (SEC Form D)</a>
+          <a class="btn secondary" href="https://apify.com/virtualsapphire/clinical-trials-biopharma-intel">ClinicalTrials Pharma/Biotech</a>
+          <a class="btn secondary" href="https://apify.com/virtualsapphire/b2b-hiring-signals-monitor">B2B Hiring Signals</a>
+          <a class="btn secondary" href="https://apify.com/virtualsapphire/us-federal-grants-contracts-api">US Federal Grants</a>
+          <a class="btn secondary" href="https://apify.com/virtualsapphire/app-marketplace-intelligence">App Marketplace Intel</a>
+        </div>
+      </div>
+      <div class="card">
+        <span class="badge b-blue">RapidAPI · Cloudflare Global Edge</span>
+        <h3>Deterministic Edge Micro-APIs</h3>
+        <p>Sub-15ms developer APIs for AI guardrails, email deliverability verification, and web-to-Markdown tech stack intelligence:</p>
+        <div class="actions">
+          <a class="btn secondary" href="https://rapidapi.com/VirtualSapphireStore/api/ai-prompt-guard-pii-json-repair">AI Prompt Guard &amp; PII</a>
+          <a class="btn secondary" href="https://rapidapi.com/VirtualSapphireStore/api/email-risk-deliverability-intelligence">Email Risk &amp; DNS</a>
+          <a class="btn secondary" href="https://rapidapi.com/VirtualSapphireStore/api/web-to-markdown-company-tech-stack">Web-to-Markdown &amp; Tech Stack</a>
+        </div>
+      </div>
+    </div>
+
     <footer>
-      Suporte: <a href="mailto:virtualsapphire.store@gmail.com">virtualsapphire.store@gmail.com</a> · © 2026 Virtual Sapphire Store
+      Support: <a href="mailto:virtualsapphire.store@gmail.com">virtualsapphire.store@gmail.com</a> · © 2026 Virtual Sapphire Store
     </footer>
   </div>
 </body>
